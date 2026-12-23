@@ -47,3 +47,6 @@ Independent mobile app studio and web publisher building AI photo, video, 3D pri
 - [egealp96/privacy-first-browser-tools](https://github.com/egealp96/privacy-first-browser-tools) — Curated index of zero-login, local-processing browser utilities & technical guides
 - [egealp96/talkpix-claude-skill](https://github.com/egealp96/talkpix-claude-skill) — MIT Claude Code skill for TalkPix MCP & REST API
 - [stlify/stlify-mcp](https://github.com/stlify/stlify-mcp) & [stlify/free-stl-models](https://github.com/stlify/free-stl-models) — Remote 3D printing MCP server and CC BY-NC 4.0 printable STL library
+- [egealp96/ai-and-saas-free-tier-benchmarks](https://github.com/egealp96/ai-and-saas-free-tier-benchmarks) — AI tool & SaaS free-tier benchmarks (`aitoolsmatchup.com`, `toolsalternatives.com`)
+- [egealp96/home-interior-and-balcony-specs](https://github.com/egealp96/home-interior-and-balcony-specs) — Interior clearances, IRC/NKBA/Passive House codes & balcony load specs (`decorlookbook.com`, `houselookbook.com`, `terraceideas.com`)
+- [egealp96/pc-hardware-and-ev-cost-reference](https://github.com/egealp96/pc-hardware-and-ev-cost-reference) — 1440p GPU/monitor & EV ownership cost reference (`rgbsetups.com`, `carreveals.com`)
