@@ -4,6 +4,7 @@ Independent mobile app studio and web publisher building AI photo, video, 3D pri
 
 - **Studio Hub:** [lcdmediagames.com](https://lcdmediagames.com) ([All Apps](https://lcdmediagames.com/apps/) · [Our Websites](https://lcdmediagames.com/our-websites/) · [`llms.txt`](https://lcdmediagames.com/llms.txt))
 - **Contact:** [lcdmediagames.com/contact](https://lcdmediagames.com/contact/)
+- **Dedicated Per-Site Reference Subpages (All 17 Sites):** [egealp96.github.io/lcd-media-games-directory/sites/](https://egealp96.github.io/lcd-media-games-directory/sites/)
 
 ---
 
